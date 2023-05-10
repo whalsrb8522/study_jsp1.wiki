@@ -11,3 +11,4 @@ modify.jsp : 상품 수정 화면
 상품명 : input
 가격 : input
 세부정보 : input
+등록 : button (Controller -> 등록 처리 후 list로 이동 (controller에서 DB에 모든 정보를 가지고 와서 list.jsp에 뿌려줌)
